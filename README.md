@@ -12,7 +12,7 @@ A keyboard-driven slide deck for an Acme founder workshop. It covers why presenc
 
 ## How it works
 
-Open `index.html` in a browser. The stage is a fixed 1280×720 canvas that scales to the window. Arrow keys, space, and on-screen buttons move through 10 slides. **F** toggles fullscreen, **S** opens speaker notes, and **?** shows shortcuts. Hash links such as `#4` jump to a slide. A reduced-motion path freezes looping animation and keeps the teaching pose visible. Fonts load from the local `fonts/` folder, so the deck works offline.
+Open `index.html` in a browser. The stage is a fixed 1280×720 canvas that scales to the window. On a phone, rotate to landscape for a larger view. Arrow keys, space, and on-screen buttons move through 10 slides. **F** toggles fullscreen, **S** opens speaker notes, and **?** shows shortcuts. Hash links such as `#4` jump to a slide. A reduced-motion path freezes looping animation and keeps the teaching pose visible. Fonts load from the local `fonts/` folder, so the deck works offline.
 
 ## Stack
 
@@ -46,8 +46,6 @@ Optional copies in this repo:
 
 - `offline.html` — a small page that links to the deck and the offline zip
 - `stage-presence-offline.zip` — the folder packed for offline use
-
-A single-file standalone HTML was skipped. Inlining the offline fonts as base64 produced accidental letter runs that failed the portfolio scrub search, so the folder version and the zip are the supported copies.
 
 There is no live hosted demo. This repository is the portfolio copy.
 
