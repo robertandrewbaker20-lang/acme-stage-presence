@@ -1,0 +1,21 @@
+Stage Presence — HTML slide deck
+Acme · Founder Workshop
+
+WHY A SINGLE index.html FILE FAILS
+The deck is a small website, not one PowerPoint-style file. It needs:
+  index.html     slides
+  styles.css     layout and brand
+  script.js      keyboard / fullscreen / speaker notes
+  fonts/         Sora + Inter (offline)
+
+If those files are not sitting next to each other, the browser shows
+unstyled text. That is what happens when only index.html is copied out.
+
+HOW TO PRESENT
+1. Keep the folder structure. Do not move index.html out by itself.
+2. Double-click index.html. It opens in Chrome, Edge, or Safari.
+3. Press F for fullscreen. Arrows or Space to advance. S for speaker notes. ? for shortcuts.
+
+If double-clicking HTML is blocked, drag index.html onto a Chrome/Edge window.
+
+Do not open the file from inside an email preview — save it first, then open from the folder.
