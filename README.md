@@ -53,4 +53,4 @@ There is no live hosted demo. This repository is the portfolio copy.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE). The bundled Inter and Sora fonts remain under the SIL Open Font License 1.1; see [fonts/OFL-Inter.txt](fonts/OFL-Inter.txt) and [fonts/OFL-Sora.txt](fonts/OFL-Sora.txt).
