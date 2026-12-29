@@ -15,6 +15,7 @@ HOW TO PRESENT
 1. Keep the folder structure. Do not move index.html out by itself.
 2. Double-click index.html. It opens in Chrome, Edge, or Safari.
 3. Press F for fullscreen. Arrows or Space to advance. S for speaker notes. ? for shortcuts.
+4. On a phone, rotate to landscape. The deck is a 1280×720 presentation canvas.
 
 If double-clicking HTML is blocked, drag index.html onto a Chrome/Edge window.
 
